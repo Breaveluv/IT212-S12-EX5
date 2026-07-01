@@ -1,0 +1,21 @@
+Đóng vai một Senior Backend Developer, hãy xây dựng mã nguồn Spring Boot cho chức năng "Đăng ký mở tài khoản cơ bản" dựa trên yêu cầu sau:
+
+1. Nghiệp vụ:
+- Input: fullName, phone, email, citizenId (Số CCCD 12 số).
+- Output: accountId, accountNumber, status (PENDING/ACTIVE).
+- Logic: Kiểm tra trùng lặp citizenId, sinh số tài khoản tự động, mặc định status là PENDING.
+
+2. Yêu cầu kỹ thuật:
+- Cấu trúc: Controller - Service (Interface/Impl) - Repository - Entity - DTO.
+- Công nghệ: Java 17, Spring Boot 3, Spring Data JPA, Lombok, Validation.
+- Validation:
+  + Các trường không được trống.
+  + Email đúng định dạng.
+  + phone phải là 10 số.
+  + citizenId phải đúng 12 số.
+- Chất lượng code: Có JavaDoc cho class/method và comment tiếng Việt giải thích logic.
+
+3. Output yêu cầu:
+- Full source code các file Java.
+- File application.properties (dùng H2 database).
+- Một sơ đồ Architecture Diagram (Mermaid) mô tả luồng đi từ Client đến Database.
